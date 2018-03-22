@@ -5,3 +5,14 @@ Jag har kommit på min idé - att jag ska göra en hemsidan som hjälper använd
 Inget var direkt svårt eftersom jag visste vad jag ville göra sen tidigare. Det ända jag var tvungen att komma på var hur min sida skulle se ut, men det gick ganska lätt. 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag göra mitt ER-diagram vilket jag tror kommer ta ganska lång tid då jag inte riktigt vet än hur databasstrukturen kommer att se ut. 
+
+## 22:e Mars
+
+### Vad har jag gjort?
+Idag har jag gjort färdigt det sista i min projektplan, dvs gjort färdigt fil- och databasstrukturen med ER-diagram. Dessutom har jag börjat på min databas och lagt in de tabeller och attribut som finns i mitt ER-diagram. Jag har även startat vagrant och börjat arbeta på navigationen.
+
+### Vad var svårt? / Vad hade jag problem med?
+Det var svårt att göra många till många relation i ER-diagrammet, men efter jag frågade David visste jag hur jag skulle göra.
+
+### Vad ska jag göra nästa gång?
+Göra klart navigationen och börja med inloggningen. Tror det kommer bli relativt enkelt då jag har gjort det många gånger förut.
