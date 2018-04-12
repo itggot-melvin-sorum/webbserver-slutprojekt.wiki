@@ -26,4 +26,17 @@ Idag har jag gjort färdigt navigationen för mina sidor samt börjat med regist
 Det var svårt att göra formuläret på sättet jag ville ha det. Först tänkte jag att jag skulle ha allting i registrerings-formuläret, alltså både inloggningsuppgifter och information om datorn. Men detta blev för rörigt och därför tänker jag dela upp det i två steg, alltså ett steg för inloggningsinformationen och en annan för datorinformationen
 
 ### Vad ska jag göra nästa gång?
-Göra klart registrering- och login-systemet. 
+Göra klart registrering- och login-systemet.
+
+## 12:e April
+
+### Vad har jag gjort?
+Gjort klart registrering- och inloggningssystemet, lagt till ett system för felmeddelanden, samt gjort lite css. 
+
+### Vad var svårt? / Vad hade jag problem med?
+Själva kodandet var inte så svårt. Det som var svårt var mer hur jag skulle använda koden för att få sidan att fungera användarvänligt. Exempelvis visste jag inte om jag ville redirecta till hemsidan efter man loggat in (och att man var utloggad), eller om jag skulle redirecta direkt till "my computer" (som inloggad) där man sedan skriver in budget och liknande. Jag bestämde mig för att göra det senare.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag göra klart en "post" för formuläret till datorinformationen. Alltså föra in information från formuläret för datorinformationen i databasen. 
+
+
