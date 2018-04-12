@@ -16,3 +16,14 @@ Det var svårt att göra många till många relation i ER-diagrammet, men efter 
 
 ### Vad ska jag göra nästa gång?
 Göra klart navigationen och börja med inloggningen. Tror det kommer bli relativt enkelt då jag har gjort det många gånger förut.
+
+## 29:e Mars
+
+### Vad har jag gjort?
+Idag har jag gjort färdigt navigationen för mina sidor samt börjat med registrering- och loginsystemet.  
+
+### Vad var svårt? / Vad hade jag problem med?
+Det var svårt att göra formuläret på sättet jag ville ha det. Först tänkte jag att jag skulle ha allting i registrerings-formuläret, alltså både inloggningsuppgifter och information om datorn. Men detta blev för rörigt och därför tänker jag dela upp det i två steg, alltså ett steg för inloggningsinformationen och en annan för datorinformationen
+
+### Vad ska jag göra nästa gång?
+Göra klart registrering- och login-systemet. 
