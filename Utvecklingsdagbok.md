@@ -39,4 +39,13 @@ Själva kodandet var inte så svårt. Det som var svårt var mer hur jag skulle 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag göra klart en "post" för formuläret till datorinformationen. Alltså föra in information från formuläret för datorinformationen i databasen. 
 
+## 19:e April
 
+### Vad har jag gjort?
+Gjort klart formuläret för datorinformationen så att informationen skickas in och lagras i databasen. Informationen är kopplad till användaren med hjälp av user_id som finns i samma tabell som informationen.
+
+### Vad var svårt? / Vad hade jag problem med?
+I början av lektionen märkte jag att min kod började bli väldigt rörig med många olika variabelnamn och routes som liknade varandra. Detta gjorde det svårt för mig att hitta bland koden. Löste det genom att ta bort vissa som var onödiga, samt bytte vissa namn så det blev mer logiskt. Förutom detta gick själva kodandet ganska bra.
+
+### Vad ska jag göra nästa gång?
+Hämta all information om datordelarna på internet och lägga in det i databasen. Efter det ska jag skriva algoritmen som använder datorinformationen från användaren för att hämta korrekta komponenter från databasen för att på så sätt bygga en optimal dator åt användaren.  
