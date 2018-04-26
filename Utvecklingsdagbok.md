@@ -49,3 +49,14 @@ I början av lektionen märkte jag att min kod började bli väldigt rörig med 
 
 ### Vad ska jag göra nästa gång?
 Hämta all information om datordelarna på internet och lägga in det i databasen. Efter det ska jag skriva algoritmen som använder datorinformationen från användaren för att hämta korrekta komponenter från databasen för att på så sätt bygga en optimal dator åt användaren.  
+
+## 26:e April
+
+### Vad har jag gjort?
+Jag har lagt in nästan alla komponenter som behövs i databasen.
+
+### Vad var svårt? / Vad hade jag problem med?
+Det tog mycket längre tid än vad jag trodde då jag var tvungen att söka upp komponenterna och kolla så att varje del är kompatibel med de andra. Detta tog extremt mycket tid vilket gjorde att jag inte hann lika långt som jag hade trodde.
+
+### Vad ska jag göra nästa gång?
+För att hinna klart i tid måste jag troligen jobba en hel del hemma. Då ska jag lägga in resterande komponenter i databasen samt skriva algoritmen som tar fram datorn. Efter detta är jag klar med själva funktionaliteten på min sida. Det som kvarstår är dock att finslipa css samt se vilka saker jag har missat för att uppnå betyget A. 
