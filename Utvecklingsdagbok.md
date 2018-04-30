@@ -59,4 +59,27 @@ Jag har lagt in nästan alla komponenter som behövs i databasen.
 Det tog mycket längre tid än vad jag trodde då jag var tvungen att söka upp komponenterna och kolla så att varje del är kompatibel med de andra. Detta tog extremt mycket tid vilket gjorde att jag inte hann lika långt som jag hade trodde.
 
 ### Vad ska jag göra nästa gång?
-För att hinna klart i tid måste jag troligen jobba en hel del hemma. Då ska jag lägga in resterande komponenter i databasen samt skriva algoritmen som tar fram datorn. Efter detta är jag klar med själva funktionaliteten på min sida. Det som kvarstår är dock att finslipa css samt se vilka saker jag har missat för att uppnå betyget A. 
+För att hinna klart i tid måste jag troligen jobba en hel del hemma. Då ska jag lägga in resterande komponenter i databasen samt skriva algoritmen som tar fram datorn. Efter detta är jag klar med själva funktionaliteten på min sida. Det som kvarstår är dock att finslipa css samt se vilka saker jag har missat i kunskapskraven.
+
+## 28:e April
+
+### Vad har jag gjort?
+Lagt in resterande komponenter i databasen, samt börjat med att hämta informationen från databasen som jag behöver för att skriva algoritmen.
+
+### Vad var svårt? / Vad hade jag problem med?
+Jag stötte på ganska mycket problem eftersom jag hade skrivit all kod i POST då det egentligen skulle ligga i GET. Detta berodde på att jag inte riktigt hade förstått skillnaderna mellan GET och POST samt hur de fungerade med varandra. Efter jag fick hjälp av en klasskompis lyckades jag dock lösa problemet samt förstå mer hur det funkar med GET och POST.  
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag börja skriva själva koden som skickar datorkomponenterna till en SLIM-fil där jag ska loopa igenom dessa för att skapa ett gränssnitt för det. 
+
+## 29:e April
+
+### Vad har jag gjort?
+Har gjort så att korrekta komponenter hämtas från databasen utifrån användarens önskemål. Dessa skickas sedan med till en SLIM-fil där jag loopar igenom dessa komponenter för att skapa boxar för varje komponent. 
+
+### Vad var svårt? / Vad hade jag problem med?
+Det som var svårt var när jag skulle skriva felhantering för om användarens budget var lägre än den billigaste datorn. Då fick jag problem när jag skulle skicka med en sträng till SLIM-filen. Jag vet inte riktigt hur jag ska lösa problemet på ett snyggt sätt men har gjort en tillfällig lösning som jag hoppas kunna ändra till något bättre med lärarens hjälp på torsdag.
+
+### Vad ska jag göra nästa gång?
+Göra klart så att alla komponenter visas för alla olika önskemål, felhantera och finslipa. 
+ 
