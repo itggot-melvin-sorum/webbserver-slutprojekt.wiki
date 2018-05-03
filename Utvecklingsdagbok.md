@@ -82,4 +82,36 @@ Det som var svårt var när jag skulle skriva felhantering för om användarens 
 
 ### Vad ska jag göra nästa gång?
 Göra klart så att alla komponenter visas för alla olika önskemål, felhantera och finslipa. 
- 
+
+## 1:a Maj 
+
+### Vad har jag gjort?
+Har fixat authorization på flera av mina sidor, dvs gjort så man inte kan komma in på vissa sidor om man inte är inloggad. Till exempel ska man inte kunna komma in på "/computer_form" eftersom det är en del av processen i att göra ett konto. Dessutom har jag lagt till lite felhantering.
+
+### Vad var svårt? / Vad hade jag problem med?
+Hade inte mycket problem med detta.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag lägga till min många till många relation i databasen, samt implementera det som en funktionalitet i hemsidan där man kan se i vilka butiker som man kan köpa komponenterna.
+
+## 2:a Maj 
+
+### Vad har jag gjort?
+Har förenklat en stor del av min kod genom att skriva smartare loopar och på så sätt kortat ner raderna kod i mina routes, specielt i "/my_computer". Dessutom har jag gjort en många till många relation i databasen och implementerat det som en funktionalitet i min sida.
+
+### Vad var svårt? / Vad hade jag problem med?
+Det strulade extremt mycket när jag skulle ändra mina loopar. I "/my_computer" var det ett tag som ingenting funkade och jag fick spendera en lång stund på att felsöka. Att det inte funkade berodde på väldigt många fel som hade hänt när jag tagit bort min gamla kod, samt lagt till min nya kod. Felen var allt från syntax error till odefinierade variabler.
+
+### Vad ska jag göra nästa gång?
+Finslipa sidan och koden ytterligare samt skriva klart i min projektplan.
+
+## 3:e Maj
+
+### Vad har jag gjort?
+Idag har jag finslipat koden och exempelvis lagt till kommentarer som förklarar vissa delar av koden. Jag har fått feedback av klasskamrater och fixat lite småsaker i bland annat css för att göra sidan mer användarvänlig. Jag har även skrivit klart min projektplan där jag lagt till beskrivning av fil- och mapp-strukturen. 
+
+### Vad var svårt? / Vad hade jag problem med?
+Stötte inte på några problem idag eftersom jag endast finslipade och gjorde småsaker.
+
+### Vad ska jag göra nästa gång?
+Ingen nästa gång, lämnar in projektet idag.
